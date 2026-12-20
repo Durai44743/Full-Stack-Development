@@ -2,7 +2,7 @@
 
 **Activity:** Installation and Setup of Node.js, Express.js, Angular, React and MongoDB.
 
-**Date:** 20 December 2026
+**Date:** 14 December 2026
 
 ## 1. Objective
 
